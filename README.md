@@ -24,9 +24,10 @@ Hi! I'm **Ramanda Nizar Firdaus**, also known as **ramnf**. I love tinkering and
 
 <!-- PROJECTS:START -->
 | Project | Description | Stack |
-| :----- | :-------- | :---- |
-| **RFID E-Money Parking System** | Parking system with e-money payments powered by RFID cards | ESP8266 NodeMCU, MFRC522, Flask, SQLite |
-| **PhonePad** | Android app that turns your phone into a Bluetooth gamepad | Kotlin, Android |
+| :------ | :---------- | :---- |
+| [**RFID-Parking-Gate**](https://github.com/Ramandanizarf/RFID-Parking-Gate) | Implementasi sistem transaksi e-Money menggunakan RFID, meliputi pembacaan identitas kartu, penulisan dan pen… | Python |
+| [**PhonePad**](https://github.com/Ramandanizarf/PhonePad) | Gamepad for Android (Optimize for Stardew Valley Game) | Kotlin, bluetooth-hid, gamepad, stardew-valley |
+| [**Automotive-Assembly-Line**](https://github.com/Ramandanizarf/Automotive-Assembly-Line) | Simulasi Automotive Assembly Line Sederhana | JavaScript |
 <!-- PROJECTS:END -->
 
 ## Tech Stack
