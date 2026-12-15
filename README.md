@@ -1,72 +1,81 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:00d4ff&height=220&section=header&text=Hi%2C%20I'm%20ramnf%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20%7C%20Tinkerer%20%7C%20Learner&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:101820,100:203A30&height=200&section=header&text=RAMNF&fontSize=70&fontColor=8DFFB0&animation=fadeIn&fontAlignY=50" width="100%"/>
 
-<a href="https://github.com/Ramandanizarf">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Building+things+with+code;Android+%7C+Web+%7C+IoT;Learning+something+new+every+day;Turning+ideas+into+working+projects" alt="Typing SVG" />
-</a>
+### `building things, one commit at a time.`
 
-<br/>
-
-<a href="https://github.com/Ramandanizarf">
-  <img src="https://img.shields.io/badge/GITHUB-6A11CB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=Ramandanizarf&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS&labelColor=6A11CB" alt="Profile views"/>
+[![GitHub](https://img.shields.io/badge/GitHub-101820?style=flat-square&logo=github&logoColor=8DFFB0)](https://github.com/Ramandanizarf)
+![Profile Views](https://komarev.com/ghpvc/?username=Ramandanizarf&style=flat-square&color=203A30&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-# About Me
+## `01 / ABOUT`
 
-Halo! Aku **ramnf**. Aku suka ngoprek dan bikin proyek, mulai dari aplikasi Android, web, sampai perangkat IoT.
-Lagi terus belajar dan nambah skill lewat proyek-proyek nyata.
+```yaml
+name: Ramanda Nizar Firdaus
+alias: ramnf
+role: Developer & Student
+interests:
+  - Software Development
+  - Android Applications
+  - Web Development
+  - Internet of Things
+currently: Learning by building
+```
 
-> ✏️ _Edit bagian ini: tulis kampus/jurusan, bidang yang kamu minati, dan skill utama kamu._
+I enjoy exploring technology and turning ideas into functional projects. From software applications to hardware-based experiments, I'm always looking for something new to build and learn.
 
-# What I'm Building
+## `02 / CURRENT PROJECTS`
 
-- 🅿️ **RFID E-Money Parking System**: ESP8266 NodeMCU + MFRC522 + Flask + SQLite
-- 🎮 **PhonePad**: app Android (Kotlin) yang mengubah HP jadi gamepad Bluetooth
+| Project | Description | Technologies |
+|:--|:--|:--|
+| 🅿️ RFID E-Money Parking System | RFID-based parking and payment system | ESP8266, MFRC522, Flask, SQLite |
+| 🎮 PhonePad | Turning an Android phone into a Bluetooth gamepad | Kotlin, Android |
 
-# Tech Stack
+## `03 / TECHNICAL SKILLS`
+
+**Languages & Development**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,kotlin,php,cs,html,css" />
+</p>
+
+**Frameworks & Tools**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=flask,laravel,androidstudio,unity,arduino,sqlite,git,github" />
+</p>
+
+## `04 / GITHUB ACTIVITY`
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,flask,sqlite,php,laravel,html,css,unity,cs,arduino,git,github&theme=dark" />
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=Ramandanizarf&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8DFFB0&icon_color=8DFFB0&text_color=c9d1d9" />
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramandanizarf&layout=compact&hide_border=true&bg_color=0d1117&title_color=8DFFB0&text_color=c9d1d9" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Ramandanizarf&hide_border=true&background=0D1117&ring=8DFFB0&fire=8DFFB0&currStreakLabel=8DFFB0&sideLabels=c9d1d9&dates=777777" />
+
 </div>
 
-# Contribution Streak
+## `05 / CONTRIBUTION GRAPH`
 
 <div align="center">
-<img src="https://streak-stats.demolab.com/?user=Ramandanizarf&hide_border=true&theme=radical&background=00000000&ring=00d4ff&fire=B026FF" />
+
+<img src="https://raw.githubusercontent.com/Ramandanizarf/Ramandanizarf/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
 </div>
 
-# GitHub Stats
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ramandanizarf&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ramandanizarf&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" />
-</div>
-
-# Contribution Snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ramandanizarf/Ramandanizarf/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Ramandanizarf/Ramandanizarf/output/github-contribution-grid-snake.svg">
-</picture>
-</div>
-
-# Connect
+---
 
 <div align="center">
 
-<a href="https://github.com/Ramandanizarf">
-  <img src="https://img.shields.io/badge/GITHUB-6A11CB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
+**RAMNF** 
 
-### RAMNF
+`code. learn. build. repeat.`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:6a11cb,100:0f0c29&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:203A30,100:101820&height=5&section=footer" width="100%"/>
 
 </div>
